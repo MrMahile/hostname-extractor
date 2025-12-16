@@ -1,0 +1,17 @@
+[package]
+name = "hostname-extractor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+xz2 = "0.1"
+clap = { version = "4", features = ["derive"] }
+indicatif = "0.17"
+memchr = "2.7"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
